@@ -1,0 +1,17 @@
+version: "1.0"
+name: qa-nested-restore-fixture
+description: Synthetic fixture for the 2026-12-02 AgileBuilder full test
+variables:
+  enabled: true
+  delimiter: "%"
+  filePatterns:
+    mode: include
+    patterns:
+      - "*.txt"
+  inquirerQuestions:
+    - name: projectName
+      type: input
+      required: true
+    - name: marker
+      type: input
+      default: restored
